@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #202735;
+    background-color: #f3f6fb;
+}
+
+.hero {
+    color: white;
+    background: linear-gradient(120deg, #172b4d, #315b91);
+    min-height: 350px;
+    padding: 20px 7%;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.navbar h2 {
+    margin-right: auto;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+.hero-content {
+    text-align: center;
+    padding: 45px 10px;
+}
+
+.hero-content h1 {
+    font-size: 38px;
+}
+
+.eyebrow {
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.main-link {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 11px 18px;
+    border-radius: 5px;
+    background-color: white;
+    color: #172b4d;
+    text-decoration: none;
+}
+
+.content-section {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 24px;
+    background-color: white;
+    border: 1px solid #dce2eb;
+    border-radius: 9px;
+}
+
+.content-section img {
+    display: block;
+    width: 100%;
+    max-height: 230px;
+    object-fit: cover;
+    margin-bottom: 18px;
+}
+
+.schedule-list li {
+    margin: 12px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 16px;
+    color: white;
+    background-color: #172b4d;
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .navbar h2 {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    .content-section {
+        margin: 15px;
+        padding: 18px;
+    }
+}

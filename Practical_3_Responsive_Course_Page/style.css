@@ -1,0 +1,72 @@
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f9;
+    color: #222222;
+}
+
+.page-header {
+    text-align: center;
+    background-color: #183153;
+    color: white;
+    padding: 30px 15px;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.course-card {
+    background-color: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 22px;
+    min-height: 230px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.course-card h2 {
+    color: #183153;
+}
+
+.course-card a {
+    display: inline-block;
+    color: #075bbb;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* Pseudo-class: changes link appearance when the pointer is over it. */
+.course-card a:hover {
+    color: #d35400;
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    background-color: #183153;
+    color: white;
+    padding: 15px;
+}
+
+/* Media query for mobile screens. */
+@media (max-width: 700px) {
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+
+    .course-card {
+        min-height: auto;
+    }
+}

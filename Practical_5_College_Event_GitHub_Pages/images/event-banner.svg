@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+  <rect width="1000" height="360" fill="#e8f0ff"/>
+  <circle cx="820" cy="90" r="58" fill="#f5bd4f"/>
+  <path d="M0 280 L180 130 L330 280 L480 110 L690 300 L820 180 L1000 300 L1000 360 L0 360 Z" fill="#315b91"/>
+  <path d="M0 315 L220 210 L390 330 L590 190 L790 320 L920 230 L1000 280 L1000 360 L0 360 Z" fill="#172b4d"/>
+  <text x="55" y="105" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="#172b4d">COLLEGE TECH FEST</text>
+  <text x="58" y="150" font-family="Arial, sans-serif" font-size="22" fill="#315b91">Ideas • Innovation • Inspiration</text>
+</svg>
